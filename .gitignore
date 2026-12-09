@@ -1,0 +1,49 @@
+# IPUMS-CPS microdata: never commit (IPUMS terms prohibit redistribution)
+data/raw/ipums/*
+!data/raw/ipums/README.md
+*.dat
+*.dat.gz
+*.dta.gz
+cps_*.dta
+*.xml
+*.cbk
+
+# Built by the pipeline. Two small files stay so R can redraw the charts without Stata.
+data/clean/*
+!data/clean/bls_monthly.dta
+!data/clean/08_draws.dta
+
+# Stata .dta files are kept only where listed above and in output/tables
+*.dta
+!data/clean/bls_monthly.dta
+!data/clean/08_draws.dta
+!output/tables/*.dta
+
+# Run outputs: logs and working figures. Only the 5 publication charts are tracked.
+output/logs/
+output/figures/*
+!output/figures/r_post/
+output/figures/r_post/*
+!output/figures/r_post/tatman_0[1-5]_*_r.png
+!output/figures/r_post/tatman_0[1-5]_*_r.svg
+*.log
+*.smcl
+Rplots.pdf
+
+# Export staging (tools/export_from_icloud.sh --code)
+.export_staging/
+
+# R, Python, editors, OS
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+*~
+*.stswp
+.DS_Store

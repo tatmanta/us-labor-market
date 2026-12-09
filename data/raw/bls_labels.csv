@@ -1,0 +1,123 @@
+var,label,series_id
+ur,Unemployment rate 16+ (U-3) SA,LNS14000000
+u6,U-6 underutilization rate SA,LNS13327709
+lfpr,Labor force participation rate 16+ SA,LNS11300000
+epop,Employment-population ratio 16+ SA,LNS12300000
+lf,Civilian labor force 16+ (thous) SA,LNS11000000
+emp,Employed 16+ (thous) SA,LNS12000000
+unemp,Unemployed 16+ (thous) SA,LNS13000000
+nilf,Not in labor force 16+ (thous) SA,LNS15000000
+lfpr_2554,LFPR 25-54 SA,LNS11300060
+epop_2554,EPOP 25-54 SA,LNS12300060
+ur_2554,Unemployment rate 25-54 SA,LNS14000060
+lf_2554,Labor force 25-54 (thous) SA,LNS11000060
+emp_2554,Employed 25-54 (thous) SA,LNS12000060
+unemp_2554,Unemployed 25-54 (thous) SA,LNS13000060
+epop_2554m,EPOP 25-54 men SA,LNS12300061
+epop_2554w,EPOP 25-54 women SA,LNS12300062
+lfpr_2554m,LFPR 25-54 men SA,LNS11300061
+lfpr_2554w,LFPR 25-54 women SA,LNS11300062
+lfpr_1619,LFPR 16-19 SA,LNS11300012
+lfpr_2024,LFPR 20-24 SA,LNS11300036
+lfpr_2534,LFPR 25-34 SA,LNS11300089
+lfpr_3544,LFPR 35-44 SA,LNS11300091
+lfpr_4554,LFPR 45-54 SA,LNS11300093
+lfpr_55p,LFPR 55+ SA,LNS11324230
+epop_1619,EPOP 16-19 SA,LNS12300012
+epop_2024,EPOP 20-24 SA,LNS12300036
+epop_2534,EPOP 25-34 SA,LNS12300089
+epop_3544,EPOP 35-44 SA,LNS12300091
+epop_4554,EPOP 45-54 SA,LNS12300093
+epop_55p,EPOP 55+ SA,LNS12324230
+ur_1619,Unemployment rate 16-19 SA,LNS14000012
+ur_2024,Unemployment rate 20-24 SA,LNS14000036
+ur_2534,Unemployment rate 25-34 SA,LNS14000089
+ur_3544,Unemployment rate 35-44 SA,LNS14000091
+ur_4554,Unemployment rate 45-54 SA,LNS14000093
+ur_55p,Unemployment rate 55+ SA,LNS14024230
+lf_1619,Labor force 16-19 (thous) SA,LNS11000012
+lf_2024,Labor force 20-24 (thous) SA,LNS11000036
+lf_2534,Labor force 25-34 (thous) SA,LNS11000089
+lf_3544,Labor force 35-44 (thous) SA,LNS11000091
+lf_4554,Labor force 45-54 (thous) SA,LNS11000093
+lf_55p,Labor force 55+ (thous) SA,LNS11024230
+emp_1619,Employed 16-19 (thous) SA,LNS12000012
+emp_2024,Employed 20-24 (thous) SA,LNS12000036
+emp_2534,Employed 25-34 (thous) SA,LNS12000089
+emp_3544,Employed 35-44 (thous) SA,LNS12000091
+emp_4554,Employed 45-54 (thous) SA,LNS12000093
+emp_55p,Employed 55+ (thous) SA,LNS12024230
+unemp_1619,Unemployed 16-19 (thous) SA,LNS13000012
+unemp_2024,Unemployed 20-24 (thous) SA,LNS13000036
+unemp_2534,Unemployed 25-34 (thous) SA,LNS13000089
+unemp_3544,Unemployed 35-44 (thous) SA,LNS13000091
+unemp_4554,Unemployed 45-54 (thous) SA,LNS13000093
+unemp_55p,Unemployed 55+ (thous) SA,LNS13024230
+n_pop,Civilian noninst. population 16+ (thous) NSA,LNU00000000
+n_pop_1619,Population 16-19 (thous) NSA,LNU00000012
+n_pop_2024,Population 20-24 (thous) NSA,LNU00000036
+n_pop_2534,Population 25-34 (thous) NSA,LNU00000089
+n_pop_3544,Population 35-44 (thous) NSA,LNU00000091
+n_pop_4554,Population 45-54 (thous) NSA,LNU00000093
+n_pop_5564,Population 55-64 (thous) NSA,LNU00000095
+n_pop_65p,Population 65+ (thous) NSA,LNU00000097
+n_lf,Labor force 16+ (thous) NSA,LNU01000000
+n_lf_1619,Labor force 16-19 (thous) NSA,LNU01000012
+n_lf_2024,Labor force 20-24 (thous) NSA,LNU01000036
+n_lf_2534,Labor force 25-34 (thous) NSA,LNU01000089
+n_lf_3544,Labor force 35-44 (thous) NSA,LNU01000091
+n_lf_4554,Labor force 45-54 (thous) NSA,LNU01000093
+n_lf_5564,Labor force 55-64 (thous) NSA,LNU01000095
+n_lf_65p,Labor force 65+ (thous) NSA,LNU01000097
+n_emp,Employed 16+ (thous) NSA,LNU02000000
+n_emp_1619,Employed 16-19 (thous) NSA,LNU02000012
+n_emp_2024,Employed 20-24 (thous) NSA,LNU02000036
+n_emp_2534,Employed 25-34 (thous) NSA,LNU02000089
+n_emp_3544,Employed 35-44 (thous) NSA,LNU02000091
+n_emp_4554,Employed 45-54 (thous) NSA,LNU02000093
+n_emp_5564,Employed 55-64 (thous) NSA,LNU02000095
+n_emp_65p,Employed 65+ (thous) NSA,LNU02000097
+f_ee,Flow E to E (thous) SA,LNS17000000
+f_ue,Flow U to E (thous) SA,LNS17100000
+f_ne,Flow N to E (thous) SA,LNS17200000
+f_oe,Flow other to E (thous) SA,LNS17300000
+f_eu,Flow E to U (thous) SA,LNS17400000
+f_uu,Flow U to U (thous) SA,LNS17500000
+f_nu,Flow N to U (thous) SA,LNS17600000
+f_ou,Flow other to U (thous) SA,LNS17700000
+f_en,Flow E to N (thous) SA,LNS17800000
+f_un,Flow U to N (thous) SA,LNS17900000
+f_nn,Flow N to N (thous) SA,LNS18000000
+f_on,Flow other to N (thous) SA,LNS18100000
+dur_mean,Mean weeks unemployed SA,LNS13008275
+dur_med,Median weeks unemployed SA,LNS13008276
+u_lt5,Unemployed <5 weeks (thous) SA,LNS13008396
+u_5_14,Unemployed 5-14 weeks (thous) SA,LNS13008756
+u_15_26,Unemployed 15-26 weeks (thous) SA,LNS13008876
+u_27p,Unemployed 27+ weeks (thous) SA,LNS13008636
+u_loser,Unemployed job losers (thous) SA,LNS13023621
+u_leaver,Unemployed job leavers (thous) SA,LNS13023705
+u_reent,Unemployed reentrants (thous) SA,LNS13023557
+u_newent,Unemployed new entrants (thous) SA,LNS13023569
+nilf_want,NILF currently want a job (thous) SA,LNS15026639
+marg_att,Marginally attached (thous) SA,LNS15026642
+discouraged,Discouraged workers (thous) SA,LNS15026645
+pt_econ,Part-time for economic reasons (thous) SA,LNS12032194
+jolts_hires,JOLTS hires rate total nonfarm SA,JTS000000000000000HIR
+jolts_quits,JOLTS quits rate total nonfarm SA,JTS000000000000000QUR
+jolts_layoffs,JOLTS layoffs & discharges rate SA,JTS000000000000000LDR
+jolts_openings,JOLTS job openings rate SA,JTS000000000000000JOR
+n_pop_fb,Foreign-born civilian noninst. population 16+ (thous) NSA,LNU00073395
+n_lf_fb,Foreign-born labor force 16+ (thous) NSA,LNU01073395
+n_emp_fb,Foreign-born employed 16+ (thous) NSA,LNU02073395
+n_pop_nb,Native-born civilian noninst. population 16+ (thous) NSA,LNU00073413
+n_lf_nb,Native-born labor force 16+ (thous) NSA,LNU01073413
+n_emp_nb,Native-born employed 16+ (thous) NSA,LNU02073413
+multijob,Multiple jobholders (thous) SA,LNS12026619
+multijob_rate,Multiple jobholders as % of employed SA,LNS12026620
+selfemp_uninc,"Self-employed, unincorporated (thous) SA",LNS12027714
+emp_ft,"Employed, usually full time (thous) SA",LNS12500000
+emp_pt,"Employed, usually part time (thous) SA",LNS12600000
+pt_nonecon,Part time for noneconomic reasons (thous) SA,LNS12032200
+ces_emp,Payroll (CES) total nonfarm employment (thous) SA,CES0000000001
+ces_hours,"CES avg weekly hours, all private employees SA",CES0500000002

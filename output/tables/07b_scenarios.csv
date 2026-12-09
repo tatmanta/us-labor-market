@@ -1,0 +1,7 @@
+sid,scenario,nim,adult_growth,phantom,pop16_nov26,ur_nov26,source
+0,CPS as published,1538.8235,1108,0,275798,3.7819982,"BLS CPS foreign-born population (LNU00073395), implied"
+1,Census 2025 pace,1262,872.70001,235.3,275562.69,3.7817559,"Census Vintage 2025, net international migration Jul 2024-Jun 2025, carried forward (illustrative carry-forward)"
+2,CBO Jan 2026,570,284.5,823.5,274974.5,3.781148,"CBO, The Demographic Outlook: 2026 to 2056 (Jan 7, 2026). Net immigration 2026 = 570k (PDF p.14: '570,000 (instead of 1.6 million) in 2026'); components LPR+ 870k (p.11), INA nonimmigrant 30k (p.11), other foreign nationals -330k (Appendix B, p"
+3,Zero,0,-200,1308,274490,3.7806444,Illustrative
+4,Brookings/AEI high,-340,-489,1597,274201,3.7803433,"Edelberg, Veuger, Watson, Macroeconomic implications of immigration flows 2025-2028, December 2026 update: 2026 net migration between -890k and -340k (verified on page)"
+5,Brookings/AEI low,-890,-956.5,2064.5,273733.5,3.7798541,"Same Brookings/AEI December 2026 update, low end of 2026 range (verified on page)"

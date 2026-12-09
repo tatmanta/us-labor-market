@@ -1,0 +1,19 @@
+item,value,note
+annual_shed_2018,23102.3669832,"thousands, 12 x monthly mean over 12 pair-months"
+annual_added_2018,16244.2251874,thousands
+annual_net_shed_2018,6858.141723632813,thousands; positive = net second jobs shed
+annual_shed_latest12,25756.33246581817,"thousands, 12 x monthly mean over 11 pair-months"
+annual_added_latest12,17593.26458618181,thousands
+annual_net_shed_latest12,8163.067915482954,thousands; positive = net second jobs shed
+labor_force_latest12,171070.5135317835,"thousands, NSA, WTFINL, cross-section average"
+level_change_ipums,-467.030395299999,"thousands, NSA, 2025m11 to 2026m10, WTFINL"
+level_change_bls_publish,-439,"thousands, SA, Nov25-Nov26 (5.7% to 5.4%)"
+hires_per_shed_job,-.1624610936385155,"sector-month FE regression, all months, N=1092"
+hires_per_shed_job_lb,-.4551450133743831,95% CI
+hires_per_shed_job_ub,.1302228260973521,95% CI
+dUR_upper_bound_pp_ipums,-.2730046140962969,"same, using the IPUMS level change"
+flow_net_shed_excess_vs_,1304.926191850141,"thousands/yr; NOISY, not used for the bound"
+dUR_upper_bound_pp,-.2566193266956187,every net shed second job (BLS -439k) hired an unemployed pe
+dUR_implied_pp,.0416906564637497,upper bound x hires-per-shed-job coefficient
+dUR_implied_pp_lb,.1167990068810026,95% CI end
+dUR_implied_pp_ub,-.0334176939535031,95% CI end

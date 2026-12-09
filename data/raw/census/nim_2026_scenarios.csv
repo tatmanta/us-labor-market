@@ -1,0 +1,6 @@
+scenario,nim_thousands,source,url
+Census 2025 pace,1262,"Census Vintage 2025, net international migration Jul 2024-Jun 2025, carried forward (illustrative carry-forward)",https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv
+CBO Jan 2026,570,"CBO, The Demographic Outlook: 2026 to 2056 (Jan 7, 2026). Net immigration 2026 = 570k (PDF p.14: '570,000 (instead of 1.6 million) in 2026'); components LPR+ 870k (p.11), INA nonimmigrant 30k (p.11), other foreign nationals -330k (Appendix B, p.31). Verified from PDF in data/raw/census/61879-Demographic-Outlook.pdf. CBO 2025 = 410k (p.14).",https://www.cbo.gov/publication/61879
+Zero,0,"Illustrative",
+Brookings/AEI high,-340,"Edelberg, Veuger, Watson, Macroeconomic implications of immigration flows 2025-2028, December 2026 update: 2026 net migration between -890k and -340k (verified on page)",https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/
+Brookings/AEI low,-890,"Same Brookings/AEI December 2026 update, low end of 2026 range (verified on page)",https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/

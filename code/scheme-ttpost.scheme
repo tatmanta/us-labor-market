@@ -1,0 +1,41 @@
+* scheme-ttpost  --  clean publication style for Substack post charts (Travis Tatman, Dec 2026)
+* Used only by 14_post_charts.do (set and restored there), so earlier charts keep their look.
+* White canvas, no boxes, solid hairline horizontal grid, horizontal tick labels, dark text inks.
+#include s2color
+
+color background        white
+color foreground        white
+color plotregion        white
+color plotregion_line   white
+color matrix_plotregion white
+color graphregion_line  white
+linewidth plotregion_line none
+
+color major_grid        "230 230 230"
+linewidth major_grid    vthin
+linepattern major_grid  solid
+yesno draw_major_hgrid  yes
+yesno draw_major_vgrid  no
+yesno draw_major_nl_vgrid no
+yesno draw_major_nl_hgrid yes
+
+color axisline          "190 190 190"
+linewidth axisline      vthin
+color tick              "190 190 190"
+linewidth tick          vthin
+anglestyle vertical_tick horizontal
+
+color text              "25 25 25"
+color body              "25 25 25"
+color heading           "25 25 25"
+color subheading        "102 102 102"
+color small_body        "102 102 102"
+color axis_title        "25 25 25"
+color tick_label        "60 60 60"
+
+color p1                "37 125 224"
+color p2                "244 114 48"
+color p3                "156 156 156"
+linewidth p1            medthin
+linewidth p2            medthin
+linewidth p3            medthin

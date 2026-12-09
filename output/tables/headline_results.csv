@@ -1,0 +1,364 @@
+section,item,value
+02a prime-age EPOP trend since 2023m1,slope pp per year,     -0.0276
+02a prime-age EPOP trend since 2023m1,95% CI low (Newey-West lag 6),     -0.0787
+02a prime-age EPOP trend since 2023m1,95% CI high,      0.0235
+02a prime-age EPOP trend last 24 months,slope pp per year,      0.0235
+02a prime-age EPOP trend last 24 months,SE,      0.0430
+02a prime-age EPOP,mean 2023,     80.6833
+02a prime-age EPOP,mean last 12 months,     80.6250
+02a prime-age EPOP,difference (pp),     -0.0583
+02a prime-age EPOP,mean 2018-2019,     79.6542
+02a prime-age LFPR trend since 2023m1,slope pp per year,      0.1235
+02a prime-age LFPR trend since 2023m1,SE,      0.0472
+02c LFPR shift-share 2023m11 -> 2026m11 (same month),d_total pp,     -0.9212
+02c LFPR shift-share 2023m11 -> 2026m11 (same month),d_composition pp,     -0.9440
+02c LFPR shift-share 2023m11 -> 2026m11 (same month),d_within pp,      0.0229
+02c LFPR shift-share 2023m11 -> 2026m11 (12-mo avg),d_total pp,     -0.7436
+02c LFPR shift-share 2023m11 -> 2026m11 (12-mo avg),d_composition pp,     -0.8985
+02c LFPR shift-share 2023m11 -> 2026m11 (12-mo avg),d_within pp,      0.1549
+02c LFPR shift-share 2025m11 -> 2026m11 (same month),d_total pp,     -0.6367
+02c LFPR shift-share 2025m11 -> 2026m11 (same month),d_composition pp,     -0.5749
+02c LFPR shift-share 2025m11 -> 2026m11 (same month),d_within pp,     -0.0618
+02c LFPR shift-share 2025m11 -> 2026m11 (12-mo avg),d_total pp,     -0.5803
+02c LFPR shift-share 2025m11 -> 2026m11 (12-mo avg),d_composition pp,     -0.5281
+02c LFPR shift-share 2025m11 -> 2026m11 (12-mo avg),d_within pp,     -0.0521
+02d January composition shift,Dec24->Jan25 (pp of LFPR),      0.0915
+02d January composition shift,Dec25->Jan26 (pp of LFPR),     -0.3602
+02d ordinary monthly composition shift,avg per month 2015-2026 (pp),     -0.0218
+02e year-over-year change to 2026m11 (thous),emp_2554,   -708.0000
+02e year-over-year change to 2026m11 (thous),pop_2554_impl,  -1040.0625
+02e year-over-year change to 2026m11 (thous),emp_4554,   -760.0000
+02e implied prime-age population,Dec25->Jan26 step (thous),  -1430.0391
+02e prime-age employment level,Dec25->Jan26 step (thous),  -1024.0000
+03a U-3 composition 2026m10 -> 2026m11,d_total pp,     -0.1265
+03a U-3 composition 2026m10 -> 2026m11,d_composition (aging) pp,     -0.0027
+03a U-3 composition 2026m10 -> 2026m11,d_within pp,     -0.1238
+03a U-3 composition 2025m11 -> 2026m11,d_total pp,     -0.5413
+03a U-3 composition 2025m11 -> 2026m11,d_composition (aging) pp,      0.0045
+03a U-3 composition 2025m11 -> 2026m11,d_within pp,     -0.5458
+03a U-3 composition 2023m11 -> 2026m11,d_total pp,      0.3176
+03a U-3 composition 2023m11 -> 2026m11,d_composition (aging) pp,     -0.0134
+03a U-3 composition 2023m11 -> 2026m11,d_within pp,      0.3310
+03a U-3 composition 2019m11 -> 2026m11,d_total pp,      0.4532
+03a U-3 composition 2019m11 -> 2026m11,d_composition (aging) pp,      0.0144
+03a U-3 composition 2019m11 -> 2026m11,d_within pp,      0.4387
+03b flows last 1 month(s) to 2026m11 (thous),inflows E->U + N->U,   2865.0000
+03b flows last 1 month(s) to 2026m11 (thous),outflows U->E + U->N,   3091.0000
+03b flows last 1 month(s) to 2026m11 (thous),U->E,   1484.0000
+03b flows last 1 month(s) to 2026m11 (thous),U->N,   1607.0000
+03b flows last 1 month(s) to 2026m11 (thous),net flow-implied change in U,   -226.0000
+03b flows last 1 month(s) to 2026m11 (thous),actual change in U level,   -200.0000
+03b flows last 1 month(s) to 2026m11,share of U outflows going to N,      0.5199
+03b flows last 6 month(s) to 2026m11 (thous),inflows E->U + N->U,  19478.0000
+03b flows last 6 month(s) to 2026m11 (thous),outflows U->E + U->N,  20011.0000
+03b flows last 6 month(s) to 2026m11 (thous),U->E,  10375.0000
+03b flows last 6 month(s) to 2026m11 (thous),U->N,   9636.0000
+03b flows last 6 month(s) to 2026m11 (thous),net flow-implied change in U,   -533.0000
+03b flows last 6 month(s) to 2026m11 (thous),actual change in U level,   -439.0000
+03b flows last 6 month(s) to 2026m11,share of U outflows going to N,      0.4815
+03b ratio_un_ue,latest,      1.0829
+03b ratio_un_ue,percentile vs 2000-latest,     80.9969
+03b ratio_un_ue,mean 2018-2019,      0.8855
+03b exitn_rate,latest,     22.7363
+03b exitn_rate,percentile vs 2000-latest,     49.0625
+03b exitn_rate,mean 2018-2019,     24.4018
+03b jf_rate,latest,     20.9960
+03b jf_rate,percentile vs 2000-latest,     20.6250
+03b jf_rate,mean 2018-2019,     27.6016
+03b ma3_ratio_un_ue,latest,      0.8904
+03b ma3_ratio_un_ue,percentile vs 2000-latest,     44.8916
+03b ma3_ratio_un_ue,mean 2018-2019,      0.8869
+03b ma3_exitn_rate,latest,     21.5165
+03b ma3_exitn_rate,percentile vs 2000-latest,     24.2236
+03b ma3_exitn_rate,mean 2018-2019,     24.4022
+03b ma3_jf_rate,latest,     24.5521
+03b ma3_jf_rate,percentile vs 2000-latest,     39.4410
+03b ma3_jf_rate,mean 2018-2019,     27.5538
+03c counterfactual at 2026m11,miss_2023_12,   -319.2101
+03c counterfactual at 2026m11,miss_2025_1,    375.2124
+03c counterfactual at 2026m11,ur_cf_2023_12,      3.8480
+03c counterfactual at 2026m11,ur_cf_2025_1,      4.2388
+03c counterfactual at 2026m11,ur_want_2023_12,      4.1105
+03c counterfactual at 2026m11,ur_want_2025_1,      3.9785
+03c counterfactual at 2026m11,ur actual,      4.0000
+04-1 two 4% economies,months 2017-19,     10.0000
+04-1 two 4% economies,months 2024-26,     22.0000
+04-1 two 4% economies dur_mean,2017-19 mean,     23.2900
+04-1 two 4% economies dur_mean,2024-26 mean,     23.0727
+04-1 two 4% economies dur_med,2017-19 mean,      9.4200
+04-1 two 4% economies dur_med,2024-26 mean,     10.2318
+04-1 two 4% economies ltu_share,2017-19 mean,     21.8864
+04-1 two 4% economies ltu_share,2024-26 mean,     23.1247
+04-1 two 4% economies jf_rate,2017-19 mean,     27.4375
+04-1 two 4% economies jf_rate,2024-26 mean,     25.6855
+04-1 two 4% economies exitn_rate,2017-19 mean,     23.9089
+04-1 two 4% economies exitn_rate,2024-26 mean,     22.9510
+04-1 two 4% economies ratio_un_ue,2017-19 mean,      0.8719
+04-1 two 4% economies ratio_un_ue,2024-26 mean,      0.8981
+04-1 two 4% economies jolts_hires,2017-19 mean,      3.8000
+04-1 two 4% economies jolts_hires,2024-26 mean,      3.3762
+04-1 two 4% economies jolts_quits,2017-19 mean,      2.2200
+04-1 two 4% economies jolts_quits,2024-26 mean,      2.0524
+04-2 trend since 2023m1 epop_2534,slope pp/yr,     -0.2435
+04-2 trend since 2023m1 epop_2534,SE,      0.0440
+04-2 trend since 2023m1 epop_3544,slope pp/yr,      0.1254
+04-2 trend since 2023m1 epop_3544,SE,      0.0396
+04-2 trend since 2023m1 epop_4554,slope pp/yr,      0.0334
+04-2 trend since 2023m1 epop_4554,SE,      0.0720
+04-2 trend since 2023m1 epop_2554m,slope pp/yr,     -0.0218
+04-2 trend since 2023m1 epop_2554m,SE,      0.0295
+04-2 trend since 2023m1 epop_2554w,slope pp/yr,      0.0078
+04-2 trend since 2023m1 epop_2554w,SE,      0.0320
+04-2 trend since 2023m1 lfpr_4554,slope pp/yr,      0.1952
+04-2 trend since 2023m1 lfpr_4554,SE,      0.0885
+05a_yoy_nsa,d_ne_5564_2025m11_to_2026m11,      0.9043
+05a_yoy_nsa,d_np_5564_2025m11_to_2026m11,      0.7846
+05a_yoy_nsa,d_ne_65p_2025m11_to_2026m11,     -0.2967
+05a_yoy_nsa,d_np_65p_2025m11_to_2026m11,     -0.3618
+05a_yoy_nsa,d_nur_5564_2025m11_to_2026m11,     -0.2105
+05a_yoy_nsa,d_nur_65p_2025m11_to_2026m11,     -0.2779
+05a_yoy_nsa,d_s_55p_pop_2025m11_to_2026m11,      0.7323
+05a_yoy_nsa,d_s_55p_lf_2025m11_to_2026m11,      0.2259
+05a_yoy_sa,d_epop_55p_2025m11_to_2026m11,     -0.7000
+05a_yoy_sa,d_lfpr_55p_2025m11_to_2026m11,     -0.7000
+05a_yoy_sa,d_ur_55p_2025m11_to_2026m11,     -0.3000
+05b_contrib,peak_month_is_2025m11,      1.0000
+05b_contrib,total_dUR_2025m11->2026m11,     -0.5413
+05b_contrib,55p_mix_2025m11->2026m11,     -0.0031
+05b_contrib,55p_rate_2025m11->2026m11,     -0.0499
+05b_contrib,55p_total_2025m11->2026m11,     -0.0530
+05b_contrib,total_dUR_excl_Jan2026_step,     -0.4755
+05b_contrib,55p_mix_excl_Jan2026_step,     -0.0022
+05b_contrib,55p_rate_excl_Jan2026_step,     -0.0979
+05b_contrib,55p_total_excl_Jan2026_step,     -0.1001
+05b_contrib,total_dUR_Jan2026_step_only,     -0.0658
+05b_contrib,55p_mix_Jan2026_step_only,     -0.0008
+05b_contrib,55p_rate_Jan2026_step_only,      0.0479
+05b_contrib,55p_total_Jan2026_step_only,      0.0472
+05c_cf,ur6_2026m11,      4.0320
+05c_cf,ur_cf_frozen_2026m11,      4.0852
+05c_cf,ur_cf_share_2026m11,      4.0356
+05c_cf,cf_frozen_minus_actual,      0.0532
+05c_cf,cf_share_minus_actual,      0.0036
+05d_unemp,d_unemp_u25_thous_2025m11_to_2026m11,   -286.0000
+05d_unemp,d_unemp_2554_thous_2025m11_to_2026m11,   -606.0000
+05d_unemp,d_unemp_55p_thous_2025m11_to_2026m11,    -81.0000
+05e_nsa,total_dUR_nsa_yoy,     -0.5337
+05e_nsa,5564_mix,      0.0007
+05e_nsa,5564_rate,     -0.0334
+05e_nsa,65p_mix,     -0.0022
+05e_nsa,65p_rate,     -0.0200
+05f_jobs_exits,2534_d_ur_calc,     -0.7914
+05f_jobs_exits,2534_emp_part_shapley,     -0.4731
+05f_jobs_exits,2534_exit_part_shapley,     -0.3183
+05f_jobs_exits,4554_d_ur_calc,     -0.4107
+05f_jobs_exits,4554_emp_part_shapley,      0.4445
+05f_jobs_exits,4554_exit_part_shapley,     -0.8552
+05f_jobs_exits,55p_d_ur_calc,     -0.2170
+05f_jobs_exits,55p_emp_part_shapley,      1.6968
+05f_jobs_exits,55p_exit_part_shapley,     -1.9138
+05f_jobs_exits,2554_d_ur_calc,     -0.5098
+05f_jobs_exits,2554_emp_part_shapley,     -0.1429
+05f_jobs_exits,2554_exit_part_shapley,     -0.3669
+05f_jobs_exits,55p_emp_change_thous,    229.0000
+05f_jobs_exits,5564_nsa_emp_change_thous,   -192.0000
+05f_jobs_exits,65p_nsa_emp_change_thous,    426.0000
+06b_full,popg_thous,    724.2823
+06b_full,aging_thous,  -1582.1071
+06b_full,withn_thous,   -170.1821
+06b_full,dlf_thous,  -1028.0000
+06b_full,demp_thous,    -74.0000
+06b_full,popfb_thous,    688.2546
+06b_full,popnb_thous,     36.0278
+06b_step,popg_thous,    -86.7105
+06b_step,aging_thous,   -989.7505
+06b_step,withn_thous,    -33.5380
+06b_step,dlf_thous,  -1110.0000
+06b_step,demp_thous,  -2051.0000
+06b_step,popfb_thous,    523.3598
+06b_step,popnb_thous,   -610.6896
+06b_excl,popg_thous,    807.6990
+06b_excl,aging_thous,   -599.9983
+06b_excl,withn_thous,   -125.7086
+06b_excl,dlf_thous,           .
+06b_excl,demp_thous,           .
+06b_excl,popfb_thous,    164.2169
+06b_excl,popnb_thous,    644.0948
+06b,aging_share_in_jan_step_pct,     62.5590
+06b2,aging_jan2026_step_thous,   -989.7505
+06b2,aging_normal_month_2026_thous,    -60.6558
+06b2,aging_jan2026_excess_over_normal_thous,   -929.0948
+06c_full,ur_no_aging,      4.6669
+06c_full,ur_no_within,      3.8780
+06c_full,ur_no_popgrowth,      3.3714
+06c_excl,ur_no_aging,      4.1195
+06c_excl,ur_no_within,      3.8529
+06c_excl,ur_no_popgrowth,      3.3239
+06c,ur_actual_nsa_nov2026,      3.7820
+06c,ur_actual_nsa_nov2025,      4.3157
+06c,ur_lowerbound_composition,      3.7753
+07a_census,nim_2024,   2734.4680
+07a_census,nim_2025,   1262.2020
+07b_cps,fb_pop_growth_nov25_nov26,   1108.0000
+07b_cps,implied_nim_2026,   1538.8235
+07b_cps,pop_growth_pace_2023_24,   1641.0000
+07c_cps_as_published,nim,   1538.8235
+07c_cps_as_published,phantom_adults,      0.0000
+07c_cps_as_published,popg,    724.2823
+07c_cps_as_published,aging,  -1582.1034
+07c_cps_as_published,withn,   -170.1789
+07c_cps_as_published,dlf,  -1028.0000
+07c_cps_as_published,slowdown_vs_2023_24,   -295.0550
+07c_cps_as_published,share_slowdown_pct,     14.4116
+07c_cps_as_published,share_aging_pct,     77.2761
+07c_cps_as_published,ur_nov26,      3.7820
+07c_cps_as_published,ur_nov26_fbrates,      3.7820
+07c_census_2025_pace,nim,   1262.0000
+07c_census_2025_pace,phantom_adults,    235.3000
+07c_census_2025_pace,popg,    578.0542
+07c_census_2025_pace,aging,  -1621.1386
+07c_census_2025_pace,withn,   -170.1249
+07c_census_2025_pace,dlf,  -1213.2094
+07c_census_2025_pace,slowdown_vs_2023_24,   -441.1646
+07c_census_2025_pace,share_slowdown_pct,     19.7616
+07c_census_2025_pace,share_aging_pct,     72.6177
+07c_census_2025_pace,ur_nov26,      3.7818
+07c_census_2025_pace,ur_nov26_fbrates,      3.7825
+07c_cbo_jan_2026,nim,    570.0000
+07c_cbo_jan_2026,phantom_adults,    823.5000
+07c_cbo_jan_2026,popg,    212.6634
+07c_cbo_jan_2026,aging,  -1718.8668
+07c_cbo_jan_2026,withn,   -169.9901
+07c_cbo_jan_2026,dlf,  -1676.1935
+07c_cbo_jan_2026,slowdown_vs_2023_24,   -806.2583
+07c_cbo_jan_2026,share_slowdown_pct,     29.9155
+07c_cbo_jan_2026,share_aging_pct,     63.7771
+07c_cbo_jan_2026,ur_nov26,      3.7811
+07c_cbo_jan_2026,ur_nov26_fbrates,      3.7836
+07c_zero,nim,      0.0000
+07c_zero,phantom_adults,   1308.0000
+07c_zero,popg,    -88.1487
+07c_zero,aging,  -1799.5254
+07c_zero,withn,   -169.8792
+07c_zero,dlf,  -2057.5532
+07c_zero,slowdown_vs_2023_24,  -1106.8247
+07c_zero,share_slowdown_pct,     35.9799
+07c_zero,share_aging_pct,     58.4978
+07c_zero,ur_nov26,      3.7806
+07c_zero,ur_nov26_fbrates,      3.7846
+07c_brookings_aei_high,nim,   -340.0000
+07c_brookings_aei_high,phantom_adults,   1597.0000
+07c_brookings_aei_high,popg,   -267.5113
+07c_brookings_aei_high,aging,  -1847.7066
+07c_brookings_aei_high,withn,   -169.8130
+07c_brookings_aei_high,dlf,  -2285.0309
+07c_brookings_aei_high,slowdown_vs_2023_24,  -1286.0403
+07c_brookings_aei_high,share_slowdown_pct,     38.9289
+07c_brookings_aei_high,share_aging_pct,     55.9308
+07c_brookings_aei_high,ur_nov26,      3.7803
+07c_brookings_aei_high,ur_nov26_fbrates,      3.7852
+07c_brookings_aei_low,nim,   -890.0000
+07c_brookings_aei_low,phantom_adults,   2064.5000
+07c_brookings_aei_low,popg,   -557.5467
+07c_brookings_aei_low,aging,  -1925.7569
+07c_brookings_aei_low,withn,   -169.7060
+07c_brookings_aei_low,dlf,  -2653.0096
+07c_brookings_aei_low,slowdown_vs_2023_24,  -1575.8374
+07c_brookings_aei_low,share_slowdown_pct,     42.9231
+07c_brookings_aei_low,share_aging_pct,     52.4544
+07c_brookings_aei_low,ur_nov26,      3.7799
+07c_brookings_aei_low,ur_nov26_fbrates,      3.7861
+08_causes,tread_median_pp,     -0.3841
+08_causes,tread_p5_pp,     -0.7155
+08_causes,tread_p95_pp,     -0.1031
+08_causes,tread_p_largest,      0.4402
+08_causes,immnet_median_pp,     -0.3061
+08_causes,immnet_p5_pp,     -0.5985
+08_causes,immnet_p95_pp,     -0.0830
+08_causes,immnet_p_largest,      0.2314
+08_causes,pace_median_pp,      0.5444
+08_causes,pace_p5_pp,      0.5443
+08_causes,pace_p95_pp,      0.5444
+08_causes,pace_p_largest,      0.0000
+08_causes,demand_median_pp,     -0.2707
+08_causes,demand_p5_pp,     -0.6556
+08_causes,demand_p95_pp,      0.1669
+08_causes,demand_p_largest,      0.3284
+08_causes,within_median_pp,     -0.0790
+08_causes,within_p5_pp,     -0.0898
+08_causes,within_p95_pp,     -0.0684
+08_causes,within_p_largest,      0.0000
+08_causes,stat_median_pp,     -0.0005
+08_causes,stat_p5_pp,     -0.0452
+08_causes,stat_p95_pp,      0.0447
+08_causes,stat_p_largest,      0.0000
+08_causes,noise_median_pp,      0.0023
+08_causes,noise_p5_pp,     -0.1955
+08_causes,noise_p95_pp,      0.1974
+08_causes,sa_ur_nov25,      4.5359
+08_causes,sa_ur_nov26,      4.0280
+08_causes,supply_share_at_prior_median,    140.3357
+08_causes,supply_share_theta1_kappa0,    280.6713
+08_causes,supply_share_theta0_kappa1,      0.0000
+09a multijob_rate,2017-19 avg,      5.0083
+09a multijob_rate,2026m11,      5.4000
+09a selfemp_share,2017-19 avg,      6.1668
+09a selfemp_share,2026m11,      5.8514
+09a ptecon_share,2017-19 avg,      3.0967
+09a ptecon_share,2026m11,      2.7231
+09a ft_share,2017-19 avg,     82.5322
+09a ft_share,2026m11,     83.1157
+09b household minus payroll (thous),2023m1,   5397.0000
+09b CES avg weekly hours,2023m1,     34.6000
+09b household minus payroll (thous),2025m11,   5311.0000
+09b CES avg weekly hours,2025m11,     34.3000
+09b household minus payroll (thous),2026m11,   4428.0000
+09b CES avg weekly hours,2026m11,     34.4000
+09b payroll jobs change (thous),2025m11 to 2026m11,    760.0000
+09c two-4% multijob_rate,2017-19 mean,      4.9600
+09c two-4% multijob_rate,2024-26 mean,      5.3227
+09c two-4% selfemp_share,2017-19 mean,      6.2941
+09c two-4% selfemp_share,2024-26 mean,      6.0347
+09c two-4% ptecon_share,2017-19 mean,      3.1781
+09c two-4% ptecon_share,2024-26 mean,      2.8057
+09c two-4% ft_share,2017-19 mean,     82.4298
+09c two-4% ft_share,2024-26 mean,     82.6269
+09c two-4% ces_hours,2017-19 mean,     34.4800
+09c two-4% ces_hours,2024-26 mean,     34.2909
+09c two-4% hh_minus_ces,2017-19 mean,   6724.5000
+09c two-4% hh_minus_ces,2024-26 mean,   4044.9092
+10_sanity,ur_nsa_latest_month,      3.9587
+10_sanity,prime_epop_nsa_latest_month,     81.2429
+10d,epop_p1,     79.4485
+10d,ft_epop_p1,     70.4163
+10d,epop_p2,     80.7203
+10d,ft_epop_p2,     71.6390
+10f,fbshare_base,     22.6063
+10f,epop_rw_minus_actual_latest12,      0.0044
+10f,fbshare_latest12,     22.8694
+10a,UtoE_age4_latest12,     25.2550
+10a,UtoE_age4_2017_19,     27.2185
+10a,UtoNany_age4_latest12,     19.6038
+10a,UtoNany_age4_2017_19,     20.9202
+10a,UtoE_age7_latest12,     24.7144
+10a,UtoE_age7_2017_19,     27.7500
+10a,UtoNany_age7_latest12,     20.0292
+10a,UtoNany_age7_2017_19,     21.8193
+10b,U_exit_Retired_4554_latest12,      3.8657
+10b,U_exit_Unable_to_work_4554_latest12,     10.7109
+10b,U_exit_Discouraged_4554_latest12,     11.6707
+10b,U_exit_Caregiving_4554_latest12,     39.9004
+10b,U_exit_Other_4554_latest12,     23.0991
+10c,theta_all,      0.0058
+10c,theta_se_all,      0.1769
+10c,theta_2017_19,      0.2046
+10c,theta_se_2017_19,      0.2674
+10c,theta_latest12,     -0.2635
+10c,theta_se_latest12,      0.5456
+10g,annual_net_shed_2018,   6858.1417
+10g,annual_net_shed_latest12,   8163.0679
+10g,level_change_ipums,   -467.0304
+10g,hires_per_shed_job,     -0.1625
+10g,hires_per_shed_job_se,      0.1492
+10g,dUR_upper_bound_pp,     -0.2566
+10g,dUR_implied_pp,      0.0417

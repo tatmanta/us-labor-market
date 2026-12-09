@@ -1,0 +1,10 @@
+scenario,window,ur
+Actual Nov 2026,Nov25->Nov26,3.7819982
+Actual Nov 2025,Nov25->Nov26,4.3156991
+No aging mix (jobs retirees leave get refilled),Nov25->Nov26,4.6669316
+No within-age exits,Nov25->Nov26,3.8779755
+No population change,Nov25->Nov26,3.3713739
+No aging mix (jobs retirees leave get refilled),Nov25->Nov26 excl. Jan step,4.1195273
+No within-age exits,Nov25->Nov26 excl. Jan step,3.8529122
+No population change,Nov25->Nov26 excl. Jan step,3.3238566
+No aging mix (jobs leave with retirees),Nov25->Nov26,3.7753398

@@ -1,0 +1,17 @@
+dim,group,period,mj
+age,16-24,2017-19,5.129272
+age,16-24,Latest 12 months,5.2975831
+age,25-34,2017-19,5.3122735
+age,25-34,Latest 12 months,5.0477743
+age,35-44,2017-19,5.2350769
+age,35-44,Latest 12 months,6.0447702
+age,45-54,2017-19,5.4845967
+age,45-54,Latest 12 months,6.3561215
+age,55-64,2017-19,4.8166337
+age,55-64,Latest 12 months,5.1125469
+age,65+,2017-19,4.3990111
+age,65+,Latest 12 months,4.5088415
+nativity,Foreign born,2017-19,3.5684116
+nativity,Foreign born,Latest 12 months,4.1402283
+nativity,Native born,2017-19,5.54035
+nativity,Native born,Latest 12 months,5.9005871

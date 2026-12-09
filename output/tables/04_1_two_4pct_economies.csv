@@ -1,0 +1,21 @@
+measure,label,mean_2017_19,mean_2024_26,diff,pct_diff
+ur,Unemployment rate 16+ (U-3) SA [LNS14000000],4.0500002,4.090909,.040909052,1.0101
+dur_mean,Mean weeks unemployed SA [LNS13008275],23.290001,23.072727,-.21727286,-.93290192
+dur_med,Median weeks unemployed SA [LNS13008276],9.4200001,10.231818,.81181806,8.6180258
+ltu_share,Long-term unemployed (27+ wks) share of unemployed (%),21.886358,23.124746,1.238387,5.6582594
+jf_rate,Job-finding rate: U->E / unemployed last month (%),27.4375,25.685452,-1.7520485,-6.3855982
+exitn_rate,Exit rate: U->N / unemployed last month (%),23.908911,22.950985,-.95792508,-4.0065608
+ratio_un_ue,U->N flows per U->E flow,.8718636,.89805961,.026196014,3.0046
+sep_rate,Separation rate: E->U / employed last month (%),1.0099496,.95623606,-.05371346,-5.3184299
+jolts_hires,JOLTS hires rate total nonfarm SA [JTS000000000000000HIR],3.8,3.3761904,-.42380953,-11.152883
+jolts_quits,JOLTS quits rate total nonfarm SA [JTS000000000000000QUR],2.22,2.052381,-.16761908,-7.5504088
+jolts_openings,JOLTS job openings rate SA [JTS000000000000000JOR],4.3899999,4.5,.10999999,2.5056946
+jolts_layoffs,JOLTS layoffs & discharges rate SA [JTS000000000000000LDR],1.2,1.0761905,-.12380954,-10.317461
+pt_econ_share,"Part-time for economic reasons, % of labor force",3.0493739,2.6907828,-.35859087,-11.759492
+nilf_want,NILF currently want a job (thous) SA [LNS15026639],5221.7002,5695.9546,474.25455,9.0823784
+nilf_want_share,"NILF wanting a job, % of population",2.0312638,2.0975184,.066254638,3.2617447
+u6_gap,U-6 minus U-3 (pp),3.9100001,3.568182,-.34181824,-8.7421541
+epop_2554,EPOP 25-54 SA [LNS12300060],79.190002,80.640907,1.4509082,1.8321861
+lfpr_2554,LFPR 25-54 SA [LNS11300060],81.979996,83.554543,1.5745461,1.9206467
+sh_loser,"Job losers, % of unemployed",47.977654,47.262276,-.7153793,-1.4910676
+sh_reent,"Reentrants, % of unemployed",30.422415,30.845221,.42280453,1.3897796

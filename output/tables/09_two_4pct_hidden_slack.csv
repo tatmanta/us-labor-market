@@ -1,0 +1,7 @@
+measure,label,mean_2017_19,mean_2024_26,diff,now
+multijob_rate,Multiple jobholding rate (% of employed),4.96,5.3227272,.36272731,5.4000001
+selfemp_share,Self-employed unincorporated (% of employed),6.2940931,6.0347037,-.25938925,5.851366
+ptecon_share,Part time for economic reasons (% of employed),3.178057,2.8056607,-.37239605,2.7231004
+ft_share,Usually full time (% of employed),82.429817,82.626884,.19706553,83.1157
+ces_hours,"CES avg weekly hours, private (SA)",34.48,34.290909,-.18909097,34.400002
+hh_minus_ces,Household employed minus payroll jobs (thous),6724.5,4044.9092,-2679.5908,4428
