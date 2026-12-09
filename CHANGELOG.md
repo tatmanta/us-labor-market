@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- `DATA_LICENSE.md`: IPUMS citation filled in (IPUMS CPS Version 14.0, extract pulled Dec 8, 2026).
+- `LICENSE`: plain MIT text only, so GitHub detects the license. The code/data split is explained in the README and `DATA_LICENSE.md`.
+
 ## v1.0-wolfers-dec2026 (Dec 9, 2026)
 
 First public release: the code and outputs behind the Dec 9, 2026 Substack post, [Spent a Tuesday Night Trying to Prove Justin Wolfers Wrong About Unemployment. Update: I Could Not.](https://travisandrewtatman.substack.com/p/wolfers-unemployment-4-percent)

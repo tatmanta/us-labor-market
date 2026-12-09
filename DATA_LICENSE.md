@@ -30,6 +30,6 @@ Steps 10 and 12 use IPUMS-CPS basic monthly microdata. The IPUMS terms of use do
 
 Tables in `output/tables/` built from the extract (10* and 12*) are aggregate statistics, which IPUMS allows to be published with a citation.
 
-IPUMS asks that work using its data cite it. Use the version shown on your extract page:
+IPUMS asks that work using its data cite it. The Dec 9, 2026 post used an extract pulled Dec 8, 2026 from IPUMS CPS Version 14.0 (current since Nov 18, 2026). If you pull your own extract, cite the version shown on your extract page.
 
-> Sarah Flood, Miriam King, Renae Rodgers, Steven Ruggles, J. Robert Warren, Daniel Backman, Annie Chen, Grace Cooper, Stephanie Richards, Megan Schouweiler, and Michael Westberry. IPUMS CPS: Version [version] [dataset]. Minneapolis, MN: IPUMS, [year]. https://doi.org/10.18128/D030.V[version]
+> Sarah Flood, Miriam King, Renae Rodgers, Steven Ruggles, J. Robert Warren, Daniel Backman, Annie Chen, Grace Cooper, Stephanie Richards, Megan Schouweiler, and Michael Westberry. IPUMS CPS: Version 14.0 [dataset]. Minneapolis, MN: IPUMS, 2026. https://doi.org/10.18128/D030.V14.0
