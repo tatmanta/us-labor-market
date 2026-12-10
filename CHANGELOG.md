@@ -1,7 +1,12 @@
 # Changelog
 
-## Unreleased
+## v1.1-cpi-dec2026 (Dec 10, 2026)
 
+November CPI update to the Dec 9 post. Nothing in the Stata pipeline changed.
+
+- `code/fetch_pay.py`: pulls average hourly earnings, CPI-U and real average hourly earnings from the BLS API into `data/raw/bls_pay.csv`.
+- `code/r/pay_chart.R`: Chart 6, wages vs. prices, 2015 to Nov 2026 (wages +3.0%, prices +3.7%, pay after inflation -0.7%).
+- Analysis README: finding 8 and Chart 6. Export script and `.gitignore` include Chart 6 and `bls_pay.csv`.
 - `DATA_LICENSE.md`: IPUMS citation filled in (IPUMS CPS Version 14.0, extract pulled Dec 8, 2026).
 - `LICENSE`: plain MIT text only, so GitHub detects the license. The code/data split is explained in the README and `DATA_LICENSE.md`.
 

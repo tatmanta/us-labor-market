@@ -4,6 +4,8 @@ Unemployment fell from 4.5% (Nov 2025) to 4.0% (Nov 2026). Justin Wolfers argued
 
 Published post: [Spent a Tuesday Night Trying to Prove Justin Wolfers Wrong About Unemployment. Update: I Could Not.](https://travisandrewtatman.substack.com/p/wolfers-unemployment-4-percent) (Substack, Dec 9, 2026). Git tag `v1.0-wolfers-dec2026` marks the code and outputs as published.
 
+**Updated Dec 10, 2026:** November CPI and real earnings came out. The post's pay sentence now covers the year to November (finding 8, Chart 6). Nothing else changed; no other step uses CPI.
+
 ## Findings
 
 **1. Prime-age employment is flat, so prime-age workers are not giving up.** The share of 25-to-54-year-olds with a job has held near 80.7% since 2023. The trend since Jan 2023 is -0.03 points a year (95% CI -0.08 to +0.02).
@@ -31,6 +33,8 @@ The ranges reflect the assumptions stated at the top of `code/08_causes.do`, not
 
 **7. Hiring is far below what 4% unemployment normally brings.** If hiring followed its 2001-19 relationship with unemployment, employers would be making about 830,000 more hires a month (Oct 2026: actual 3.37% vs expected 3.89% of jobs). Hiring in 2025 and 2026 was the slowest since 2012.
 
+**8. Pay after inflation is falling (added Dec 10, 2026).** In the year to November, average hourly earnings for private workers rose 3.0% and prices (CPI-U) rose 3.7%. BLS real average hourly earnings fell 0.7%, the same as in the year to September.
+
 ## Charts
 
 ![Chart 5. Employers are making about 830,000 fewer hires a month than they normally would at today's unemployment rate](../../output/figures/r_post/tatman_05_hiring-gap_r.png)
@@ -41,6 +45,10 @@ The ranges reflect the assumptions stated at the top of `code/08_causes.do`, not
 | Chart 1. The share of 25-to-54-year-olds with a job has held near 80.7% since 2023. | Chart 2. Aging and slower immigration account for most of the drop; population growth pushed the other way. |
 | ![Chart 3. Layoffs vs hiring](../../output/figures/r_post/tatman_03_layoffs-vs-hiring_r.png) | ![Chart 4. Full-time work](../../output/figures/r_post/tatman_04_full-time-work_r.png) |
 | Chart 3. Fewer people are losing jobs, and unemployed people are finding work more slowly than in 2017-19. | Chart 4. Since 2023, full-time employment fell six times as much as total employment for 25-to-54-year-olds. |
+
+![Chart 6. Prices are rising faster than pay again](../../output/figures/r_post/tatman_06_pay-vs-prices_r.png)
+
+Chart 6 (Dec 10 update). Wages rose 3.0% and prices 3.7% in the year to November 2026.
 
 SVG versions sit next to each PNG in `output/figures/r_post/`.
 
@@ -57,6 +65,7 @@ SVG versions sit next to each PNG in `output/figures/r_post/`.
 | Multiple jobholding 5.4%, ~5.0% before | `01_import.do`, `09_hidden_slack.do` | `09_hidden_slack_monthly.csv` |
 | ~830,000 fewer hires a month (Chart 5) | `r/post_charts.R` (prints the fit and gap) | from `data/raw/bls_long.csv` |
 | Hires and quits vs 2013 and 2015; openings 4.5% vs 4.4% | JOLTS series in `data/raw/bls_long.csv`; two-4% comparison in `04_holes.do` | `04_1_two_4pct_economies.csv` |
+| Wages +3.0%, prices +3.7%, pay after inflation -0.7% (Chart 6) | `fetch_pay.py` pulls the series; chart in `r/pay_chart.R` (prints the values) | `data/raw/bls_pay.csv` |
 
 Tables are in `output/tables/`. [docs/FINDINGS.md](../../docs/FINDINGS.md) is the full numbered findings log (F1-F22) written during the analysis.
 

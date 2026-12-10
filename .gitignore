@@ -19,13 +19,13 @@ data/clean/*
 !data/clean/08_draws.dta
 !output/tables/*.dta
 
-# Run outputs: logs and working figures. Only the 5 publication charts are tracked.
+# Run outputs: logs and working figures. Only the publication charts are tracked.
 output/logs/
 output/figures/*
 !output/figures/r_post/
 output/figures/r_post/*
-!output/figures/r_post/tatman_0[1-5]_*_r.png
-!output/figures/r_post/tatman_0[1-5]_*_r.svg
+!output/figures/r_post/tatman_0[1-6]_*_r.png
+!output/figures/r_post/tatman_0[1-6]_*_r.svg
 *.log
 *.smcl
 Rplots.pdf

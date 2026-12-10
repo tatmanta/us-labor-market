@@ -22,7 +22,7 @@ cp_file() {  # cp_file <path relative to the project root>
 }
 
 # 1. Small public raw data (each file under 20 MB). IPUMS microdata is never copied.
-for f in data/raw/bls_long.csv data/raw/bls_labels.csv \
+for f in data/raw/bls_long.csv data/raw/bls_labels.csv data/raw/bls_pay.csv \
          data/raw/census/NST-EST2025-ALLDATA.csv data/raw/census/nim_2026_scenarios.csv data/raw/census/cbo.txt \
          data/raw/dol/ar5159.csv data/raw/dol/ar539.csv data/raw/dol/state_max_weeks.csv \
          data/raw/ssa/README.md data/raw/ssa/TRTables_TR2026.xlsx data/raw/epi/README.md \
@@ -34,9 +34,9 @@ done
 cp_file data/clean/bls_monthly.dta
 cp_file data/clean/08_draws.dta
 
-# 3. Saved results: every table, and the 5 R publication charts (PNG + SVG)
+# 3. Saved results: every table, and the R publication charts (PNG + SVG)
 for f in "$SRC"/output/tables/*.csv "$SRC"/output/tables/*.dta \
-         "$SRC"/output/figures/r_post/tatman_0[1-5]_*_r.png "$SRC"/output/figures/r_post/tatman_0[1-5]_*_r.svg; do
+         "$SRC"/output/figures/r_post/tatman_0[1-6]_*_r.png "$SRC"/output/figures/r_post/tatman_0[1-6]_*_r.svg; do
   cp_file "${f#"$SRC/"}"
 done
 
